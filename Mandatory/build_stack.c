@@ -6,7 +6,7 @@
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/04 15:00:03 by fbelkass          #+#    #+#             */
-/*   Updated: 2025/02/07 21:09:56 by fbelkass         ###   ########.fr       */
+/*   Updated: 2025/02/08 20:41:44 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,14 +53,14 @@ void	free_stack(t_stack *stack)
 	}
 }
 
-static void	process_string_and_add_to_stack(char **s, int i, t_stack **stack,
+static void	process_string_and_add_to_stack(char *s, t_stack **stack,
 		int *n)
 {
 	char	**r;
 	int		j;
 	t_stack	*new;
 
-	r = ft_split(s[i], ' ');
+	r = ft_split(s, ' ');
 	j = 0;
 	while (r[j])
 	{
@@ -88,7 +88,7 @@ t_stack	*build_stack(char **s, int c)
 	n = 0;
 	while (i < c)
 	{
-		process_string_and_add_to_stack(s, i, &stack, &n);
+		process_string_and_add_to_stack(s[i], &stack, &n);
 		i++;
 	}
 	return (stack);

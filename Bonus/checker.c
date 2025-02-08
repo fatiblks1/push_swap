@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   checker.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fbelkass <fbelkass@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/05 18:57:43 by fbelkass          #+#    #+#             */
-/*   Updated: 2025/02/07 20:41:34 by fbelkass         ###   ########.fr       */
+/*   Updated: 2025/02/08 18:54:22 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,8 @@ int	main(int argc, char **argv)
 	t_stack	*a;
 	t_stack	*b;
 
+	if (argc < 2)
+		return (0);
 	parse_arguments(argc, argv);
 	a = build_stack(argv, argc);
 	b = NULL;

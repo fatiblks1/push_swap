@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap_bonus.h                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fbelkass <fbelkass@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/05 16:04:57 by fbelkass          #+#    #+#             */
-/*   Updated: 2025/02/07 20:48:03 by fbelkass         ###   ########.fr       */
+/*   Updated: 2025/02/08 18:59:29 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,7 +34,6 @@ void				free_split(char **split);
 char				**ft_split(char *s, char c);
 
 void				free_stack(t_stack *stack);
-int					mltpt_sp(const char *str);
 
 void				swap_a(t_stack **s);
 void				swap_b(t_stack **s);

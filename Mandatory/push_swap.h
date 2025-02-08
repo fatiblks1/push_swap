@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fbelkass <fbelkass@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/04 15:00:31 by fbelkass          #+#    #+#             */
-/*   Updated: 2025/02/07 20:04:24 by fbelkass         ###   ########.fr       */
+/*   Updated: 2025/02/08 18:59:07 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,7 +72,6 @@ void				free_split(char **split);
 char				**ft_split(char *s, char c);
 
 int					check_duplicates(char **argv);
-int					mltpt_sp(const char *str);
 char				*ft_strdup(char *s);
 char				*ft_substr(char *s, int start, int len);
 void				free_double_str(char **str);

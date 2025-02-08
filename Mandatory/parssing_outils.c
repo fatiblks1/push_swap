@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parssing_outils.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fbelkass <fbelkass@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/07 17:01:41 by fbelkass          #+#    #+#             */
-/*   Updated: 2025/02/07 20:17:29 by fbelkass         ###   ########.fr       */
+/*   Updated: 2025/02/08 18:58:55 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -67,20 +67,6 @@ static int	check_split_duplicates(char **split_args, char **argv, int i)
 			return (1);
 		}
 		j++;
-	}
-	return (0);
-}
-
-int	mltpt_sp(const char *str)
-{
-	int	i;
-
-	i = 0;
-	while (str[i])
-	{
-		if (str[i] == ' ' && str[i + 1] == ' ')
-			return (1);
-		i++;
 	}
 	return (0);
 }

@@ -6,7 +6,7 @@
 /*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/07 20:05:19 by fbelkass          #+#    #+#             */
-/*   Updated: 2025/02/07 21:16:27 by fbelkass         ###   ########.fr       */
+/*   Updated: 2025/02/08 20:49:06 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,8 @@ int	main(int argc, char **argv)
 	t_stack	*r;
 	t_stack	*b;
 
+	if (argc < 2)
+		return (0);
 	parse_arguments(argc, argv);
 	r = build_stack(argv, argc);
 	b = NULL;

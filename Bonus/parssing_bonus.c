@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parssing_bonus.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fbelkass <fbelkass@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/05 16:12:40 by fbelkass          #+#    #+#             */
-/*   Updated: 2025/02/07 20:29:48 by fbelkass         ###   ########.fr       */
+/*   Updated: 2025/02/08 18:54:50 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -57,9 +57,6 @@ static void	check_argument_validity(char *arg)
 	char	**args;
 	int		j;
 
-	if (!arg || arg[0] == '\0' || mltpt_sp(arg) || arg[0] == ' '
-		|| arg[ft_strlen(arg) - 1] == ' ')
-		display_error();
 	args = ft_split(arg, ' ');
 	if (!args || !args[0])
 		display_error();
@@ -76,8 +73,6 @@ void	parse_arguments(int argc, char **argv)
 {
 	int	i;
 
-	if (argc < 2 || !argv)
-		display_error();
 	i = 1;
 	if (check_duplicates(argv))
 		display_error();
