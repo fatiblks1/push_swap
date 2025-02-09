@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   checker_outils.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fbelkass <fbelkass@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: fbelkass <fbelkass@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/02/05 21:01:22 by fbelkass          #+#    #+#             */
-/*   Updated: 2025/02/07 20:46:38 by fbelkass         ###   ########.fr       */
+/*   Updated: 2025/02/09 14:07:26 by fbelkass         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -73,8 +73,9 @@ void	read_operations(t_stack **a, t_stack **b)
 		buffer[bytes_read] = '\0';
 		if (!is_operation(buffer))
 		{
+			free_stack(*a);
+			free_stack(*b);
 			display_error();
-			return ;
 		}
 		applic_op(a, b, buffer);
 		bytes_read = read(0, buffer, BUFFER_SIZE);

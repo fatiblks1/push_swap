@@ -35,7 +35,7 @@ $(NAME_B): $(src_b) $(obj_b) Bonus/push_swap_bonus.h
 	
 
 %.o: %.c
-	$(cc) -c $< -o $@
+	$(cc) $(flags) -c $< -o $@
 
 
 clean:

@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "random": "c",
+        "chrono": "c",
+        "variant": "c"
+    }
+}
